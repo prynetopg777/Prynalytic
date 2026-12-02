@@ -1,4 +1,8 @@
+<p align="center"><img src="docs/banner.png" alt="Prynalytic: League fundamentals, taught through stats" width="820"></p>
+
 # Prynalytic
+
+<img src="docs/logo.svg" alt="The Prynalytic fox" width="88" align="right">
 
 **League of Legends fundamentals, taught through stats.** Prynalytic shows you how safe a blind pick is, who counters whom,
 which teammates pair well and how a draft is likely to play out. Everything is worked out from hundreds of thousands of
@@ -26,6 +30,50 @@ Prynalytic tells you when a newer version is out. You can also watch this reposi
 - **Pool, Role overview, Synergy and Champion Archetypes**: plan a champion pool, compare a role, and see which champions
   and play styles work together.
 - **Short or Full detail**: one switch for less reading or the whole explanation.
+
+<details>
+<summary><b>A closer look at the Champion page</b></summary>
+
+<br>
+
+Pick a role and a champion, and the page answers one question first: **can you lock this champion early, or will someone
+punish it?**
+
+**The four headline numbers**
+
+- **Games**: how many games the champion has in that role. More games means every number below it is more settled.
+- **Win rate**: how often it wins in that role, shown against the role's typical result and with how strong the champion is
+  on its own.
+- **How much matchups matter** (true spread): how far the champion's results swing with the lane opponent, after the part
+  that is only luck is taken out. A small spread means you can pick it into almost anything; a large one means when you pick
+  it matters.
+- **Countered if picked blind**: if you lock it first, the chance the enemy team can still answer it, counting all five
+  enemies and the champions players in each role tend to have ready. Lower is safer early. Higher isn't worse, it usually
+  suits a late pick.
+
+**The tabs**
+
+- **Overview**: a short summary in plain words, then every lane opponent on one chart: how each matchup goes compared with
+  what you'd expect, with a likely range around it, and which ones cross the line into a real counter.
+- **Build**: runes, spells, starting items, core items, boots and skill order from games of that champion, plus situational
+  items that answer a particular enemy team. Items that players buy but that haven't paid off are marked as such.
+- **Guide**: strengths and weaknesses, early, mid and late game, abilities, combos, tips and easy, medium and hard matchups,
+  paraphrased from public guide videos and credited to their creators.
+- **Counters**: every lane matchup in one sortable table, separating confirmed counters from leads to keep an eye on.
+- **Allies**: the teammates the champion does best and worst with, and which of those pairings are clear rather than noise.
+- **Details**: how settled the numbers are, how the champion's role compares with the others, and how things change by rank.
+
+**How the numbers are worked out, in words**
+
+- **Luck is taken out before anything is called a pattern.** A handful of lucky games never makes a counter: results from
+  small samples are pulled toward what's expected until there are enough games to say otherwise.
+- **A strong opponent isn't the same as a counter.** Losing to a champion that beats everyone is separated from losing to one
+  that beats *you*.
+- **Every number says how sure it is.** Ranges come with the results, and a counter is only called one when the games are
+  there and the gap is clear.
+- **The draft read was checked against drafts it had never seen**, and the page says where a result is still provisional.
+
+</details>
 
 ![The Draft simulator](docs/draft.png)
 
@@ -59,6 +107,11 @@ newer games.
 ## Problems and ideas
 
 Open an [issue](https://github.com/prynetopg777/Prynalytic/issues).
+
+## The fox
+
+Prynalytic's mark is a fox with five tails, one for each of the five play-style colours the app sorts champions and team
+comps into.
 
 ## Credits
 
