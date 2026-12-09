@@ -8,6 +8,10 @@
 which teammates pair well and how a draft is likely to play out. Everything is worked out from hundreds of thousands of
 ranked solo queue games and explained in plain words, so you don't need a stats background to use it.
 
+<p align="center"><a href="docs/tour.mp4"><img src="docs/preview.gif" alt="Prynalytic in 20 seconds: the Champion page, Counters, Draft, Build, Synergy and themes" width="820"></a></p>
+
+<p align="center"><b><a href="docs/tour.mp4">Watch the one-minute tour (MP4)</a></b>, which also shows how the numbers are worked out.</p>
+
 ![The Champion page](docs/champion.png)
 
 ## Download
