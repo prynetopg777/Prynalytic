@@ -33,7 +33,10 @@ Prynalytic tells you when a newer version is out. You can also watch this reposi
   ban ideas and a read on which team's draft looks better.
 - **Pool, Role overview, Synergy and Champion Archetypes**: plan a champion pool, compare a role, and see which champions
   and play styles work together.
+- **Drill**: guess which side a real ranked draft favors and see who actually won, or guess the typical laning numbers for
+  a champion and role.
 - **Short or Full detail**: one switch for less reading or the whole explanation.
+- **Languages**: English, plus Korean, Vietnamese, Filipino and Thai as machine translations.
 
 <details>
 <summary><b>A closer look at the Champion page</b></summary>
@@ -87,6 +90,15 @@ Choose **Prynalytic Live** while installing to follow your real champ select. Li
 on your own PC and shows the read beside it: in the page's Live tab, and in an overlay over the client. The overlay shows
 champion names and numbers only, never player names, and steps aside while your rune editor is open.
 
+After each game, Live opens a **post-game card** made for learning: one habit to focus on (kept for up to 10 games and
+shown again in champ select), one thing that went well, and the three moments that mattered most. Every other number,
+measured against the typical range for your champion, role and rank, sits under "All numbers". **Your progress** follows
+your last 20 saved games and compares your focus habit before and during. Short lessons and small interactive explainers
+cover fundamentals such as wave timing and slow pushes, and you can copy the card as a picture. Saved cards stay on your PC.
+
+**Watch** (new, experimental) opens your own replay at one of those moments. Add `EnableReplayApi=1` under `[General]`
+in League's `Config\game.cfg` first; it works for games finished while Live was running.
+
 ## Ten themes
 
 Broadcast, Slate, Synthwave, Sakura, Gamer Girl, Forest, LeBron, Glass, High Contrast and Jinxed. Each one is its own world
@@ -97,8 +109,14 @@ animations when Windows asks for reduced motion.
 
 ## Privacy
 
-- Nothing about you is collected or sent anywhere.
-- Prynalytic Live talks only to the League client on your own PC.
+- Prynalytic Live reads the League client on your own PC. The only thing it ever asks the client to do is open your own
+  replay when you press **Watch**, never during a game. Your games, post-game cards and share pictures stay on your PC.
+- Since 1.1.0, Prynalytic Live sends **anonymous usage stats** to the developer, to see whether Prynalytic helps people
+  keep playing and learning: a random install ID, which tabs you open, when champ select starts and a game ends (queue and
+  win), your assigned role and your own rank tier, and whether you opened the post-game card, answered a drill right,
+  opened Your progress or made a share picture. Never your name, Riot ID or anything about other players, and location
+  lookup is off. It is **on by default**; turn it off with the **Usage stats** button at the top of the page.
+- The page on its own, without Live, sends no usage stats.
 - The page loads champion icons and art from Riot's Data Dragon, and once a day asks GitHub whether a newer version is out.
   Neither request carries anything about you.
 
