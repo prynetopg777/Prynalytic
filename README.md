@@ -27,14 +27,21 @@ Prynalytic tells you when a newer version is out. You can also watch this reposi
 
 ## What's inside
 
+- **Today**: your last game with its splash art, a daily map puzzle, your next lesson and the champions that changed most
+  in the newest patch, written as plain sentences.
 - **Champion pages**: win rate, how much matchups matter, how often a champion gets countered when picked blind, counters,
   allies, builds and a guide, each with a short explanation of what the number means.
 - **Draft simulator**: walk through champ select in pick order, for practice or alongside a real game, with pick ideas,
   ban ideas and a read on which team's draft looks better.
 - **Pool, Role overview, Synergy and Champion Archetypes**: plan a champion pool, compare a role, and see which champions
   and play styles work together.
-- **Drill**: guess which side a real ranked draft favors and see who actually won, or guess the typical laning numbers for
-  a champion and role.
+- **Drill**: map puzzles on a game camera (champion portraits with levels, minion waves, tower range and a clock), a map
+  of 26 common game patterns, real ranked drafts to call, and a numbers quiz. After you pick, it shows why, and where
+  ranked games could measure it, how often each spot was on the winning team.
+- **Explainers**: 14 short animated lessons on waves, backs, objectives and the jungle, each with a step list, a timeline
+  you can scrub, a try it mode and the facts it uses.
+- **Settings**: one menu for theme, animations (on, off or follow Windows), reading level, champ select mode, language,
+  usage stats and help.
 - **Short or Full detail**: one switch for less reading or the whole explanation.
 - **Languages**: English, plus Korean, Vietnamese, Filipino and Thai as machine translations.
 
@@ -90,13 +97,14 @@ Choose **Prynalytic Live** while installing to follow your real champ select. Li
 on your own PC and shows the read beside it: in the page's Live tab, and in an overlay over the client. The overlay shows
 champion names and numbers only, never player names, and steps aside while your rune editor is open.
 
-After each game, Live opens a **post-game card** made for learning: one habit to focus on (kept for up to 10 games and
-shown again in champ select), one thing that went well, and the three moments that mattered most. Every other number,
-measured against the typical range for your champion, role and rank, sits under "All numbers". **Your progress** follows
-your last 20 saved games and compares your focus habit before and during. Short lessons and small interactive explainers
+After each game, Live opens a **post-game card** made for learning: a splash hero with your key stats against their
+typical ranges, one habit to focus on (kept for up to 10 games and shown again in champ select), one thing that went well,
+and three moments with a map picture each. Every other number,
+measured against the typical range for your champion, role and rank, sits under "All numbers". **Your progress** shows a
+habit card for each habit: how many of your last 20 saved games met it, game by game, plus your roles. Short lessons and small interactive explainers
 cover fundamentals such as wave timing and slow pushes, and you can copy the card as a picture. Saved cards stay on your PC.
 
-**Watch** (new, experimental) opens your own replay at one of those moments. Add `EnableReplayApi=1` under `[General]`
+**Watch** (experimental) opens your own replay at one of those moments. Add `EnableReplayApi=1` under `[General]`
 in League's `Config\game.cfg` first; it works for games finished while Live was running.
 
 ## Ten themes
