@@ -2,21 +2,21 @@
 
 # Prynalytic
 
-<img src="docs/logo.svg" alt="The Prynalytic fox" width="88" align="right">
+<img src="docs/logo.png" alt="The Prynalytic fox" width="88" align="right">
 
 **League of Legends fundamentals, taught through stats.** Prynalytic shows you how safe a blind pick is, who counters whom,
 which teammates pair well and how a draft is likely to play out. Everything is worked out from hundreds of thousands of
 ranked solo queue games and explained in plain words, so you don't need a stats background to use it.
 
-<p align="center"><a href="docs/tour.mp4"><img src="docs/preview.gif" alt="Prynalytic in 20 seconds: the Champion page, Counters, Draft, Build, Synergy and themes" width="820"></a></p>
+<p align="center"><a href="docs/tour.mp4"><img src="docs/preview.gif" alt="Prynalytic in motion: Today, Draft, a map puzzle, the Champion page, the champ select overlay and the themes" width="820"></a></p>
 
-<p align="center"><b><a href="docs/tour.mp4">Watch the one-minute tour (MP4)</a></b>, which also shows how the numbers are worked out.</p>
+<p align="center"><b><a href="docs/tour.mp4">Watch the 75-second tour (MP4)</a></b>, which also shows how the numbers are worked out.</p>
 
 ![The Champion page](docs/champion.png)
 
 ## Download
 
-**[Get the latest installer](https://github.com/prynetopg777/Prynalytic/releases/latest)** (Windows 10 and 11, about 40 MB).
+**[Get the latest installer](https://github.com/prynetopg777/Prynalytic/releases/latest)** (Windows 10 and 11, about 50 MB).
 
 1. Download `Prynalytic-Setup-<version>-release.exe` from the latest release.
 2. Run it. Because the installer isn't code-signed, Windows may show **"Windows protected your PC"**. Click **More info**,
@@ -27,17 +27,19 @@ Prynalytic tells you when a newer version is out. You can also watch this reposi
 
 ## What's inside
 
-- **Today**: your last game with its splash art, a daily map puzzle, your next lesson and the champions that changed most
-  in the newest patch, written as plain sentences.
+- **Today**: what you need now, one step at a time over a living map: a warm-up puzzle, one goal, and your last game or one
+  moment from it.
 - **Champion pages**: win rate, how much matchups matter, how often a champion gets countered when picked blind, counters,
   allies, builds and a guide, each with a short explanation of what the number means.
-- **Draft simulator**: walk through champ select in pick order, for practice or alongside a real game, with pick ideas,
-  ban ideas and a read on which team's draft looks better.
+- **Draft**: walk through champ select in pick order, for practice or alongside a real game, with enemies on top, your team
+  below and one champion in the middle, with bars that show what makes its score. It gives pick ideas, ban ideas, a read on
+  which team's draft looks better and what your team still needs.
 - **Pool, Role overview, Synergy and Champion Archetypes**: plan a champion pool, compare a role, and see which champions
   and play styles work together.
-- **Drill**: map puzzles on a game camera (champion portraits with levels, minion waves, tower range and a clock), a map
-  of 26 common game patterns, real ranked drafts to call, and a numbers quiz. After you pick, it shows why, and where
-  ranked games could measure it, how often each spot was on the winning team.
+- **Drill**: 60 map puzzles. Choose on the map, and the answer tells you why the better play beats the one you picked, then
+  shows it paying off. There's also a map of 26 common game patterns and real ranked drafts to call.
+- **Rift Theater**: watch your own ranked game on a 3D map. The camera follows the fights, and the game stops at moments
+  where you choose again. Places are saved once a minute, so the ways between them are marked as estimated.
 - **Explainers**: 14 short animated lessons on waves, backs, objectives and the jungle, each with a step list, a timeline
   you can scrub, a try it mode and the facts it uses.
 - **Settings**: one menu for theme, animations (on, off or follow Windows), reading level, champ select mode, language,
@@ -95,7 +97,13 @@ punish it?**
 
 Choose **Prynalytic Live** while installing to follow your real champ select. Live reads your draft from the League client
 on your own PC and shows the read beside it: in the page's Live tab, and in an overlay over the client. The overlay shows
-champion names and numbers only, never player names, and steps aside while your rune editor is open.
+champion names and numbers only, never player names.
+
+**The overlay frames the League client**: who the draft favors on top, a champion picture beside every player's card, damage
+and runes under them, your best pick at the lower right, and your game plan against theirs along the bottom. It stays up while
+you edit your runes. If there's no room around the client, you get a smaller overlay instead.
+
+![The champ select overlay in three themes](docs/overlay.jpg)
 
 After each game, Live opens a **post-game card** made for learning: a splash hero with your key stats against their
 typical ranges, one habit to focus on (kept for up to 10 games and shown again in champ select), one thing that went well,
@@ -104,26 +112,35 @@ measured against the typical range for your champion, role and rank, sits under 
 habit card for each habit: how many of your last 20 saved games met it, game by game, plus your roles. Short lessons and small interactive explainers
 cover fundamentals such as wave timing and slow pushes, and you can copy the card as a picture. Saved cards stay on your PC.
 
-**Watch** (experimental) opens your own replay at one of those moments. Add `EnableReplayApi=1` under `[General]`
-in League's `Config\game.cfg` first; it works for games finished while Live was running.
+**Your fights** sorts every saved fight you were near by whether you had fewer, as many or more allies there than enemies.
 
-## Ten themes
+**Watch** (experimental) opens your own replay at one of those moments. The first time, Prynalytic turns on League's replay
+setting for you. It works for games finished while Live was running.
 
-Broadcast, Slate, Synthwave, Sakura, Gamer Girl, Forest, LeBron, Glass, High Contrast and Jinxed. Each one is its own world
-on the page, in the graphs and on the overlay. High Contrast keeps every word at 7:1 contrast, and every theme stops its
-animations when Windows asks for reduced motion.
+**Phone remote** (off until you turn it on in Settings): scan a code, then accept the queue, ban, pick, set spells, edit runes
+and choose a skin from your phone, with Prynalytic's pick and ban ideas beside you. The phone and the PC must be on the same
+router. The link is plain HTTP on your home network, so anyone on it who holds the code could use it; "New code" unpairs
+every phone.
 
-![Four of the themes](docs/themes.png)
+## Thirteen themes
+
+Broadcast, Slate, Synthwave, Sakura, Gamer Girl, Forest, LeBron, Glass, High Contrast, Jinxed, and new in 1.3.0: **Main
+Stage**, a finals arena; **Locker Room**, a clubhouse between games; and **Game Night**, a fantasy tabletop. Each one is its
+own world on the page, in the graphs and on the overlay, with its own fox. High Contrast keeps every word at 7:1 contrast, and
+every theme stops its animations when Windows asks for reduced motion.
+
+![Main Stage, Locker Room, Game Night and Sakura](docs/themes.png)
 
 ## Privacy
 
-- Prynalytic Live reads the League client on your own PC. The only thing it ever asks the client to do is open your own
-  replay when you press **Watch**, never during a game. Your games, post-game cards and share pictures stay on your PC.
+- Prynalytic Live reads the League client on your own PC. It asks the client to do something only when you press a
+  button, and never during a game: **Watch** opens your own replay, and the phone remote, off until you turn it on, can accept
+  the queue, ban, pick, and set spells, runes and a skin. Your games, post-game cards and share pictures stay on your PC.
 - Since 1.1.0, Prynalytic Live sends **anonymous usage stats** to the developer, to see whether Prynalytic helps people
   keep playing and learning: a random install ID, which tabs you open, when champ select starts and a game ends (queue and
   win), your assigned role and your own rank tier, and whether you opened the post-game card, answered a drill right,
   opened Your progress or made a share picture. Never your name, Riot ID or anything about other players, and location
-  lookup is off. It is **on by default**; turn it off with the **Usage stats** button at the top of the page.
+  lookup is off. It is **on by default**; turn it off with the **Usage stats** button in Settings, at the top of the page.
 - The page on its own, without Live, sends no usage stats.
 - The page loads champion icons and art from Riot's Data Dragon, and once a day asks GitHub whether a newer version is out.
   Neither request carries anything about you.
@@ -147,9 +164,8 @@ comps into.
 
 - The blind-pick method is inspired by MachineLoLing's "The math behind champion blindability".
 - Champion guide tips are paraphrased from public guide videos and credited to their creators on each champion's Guide tab.
-- LeBron theme photo: "LeBron James, 25 November 2023 01" by Erik Drost, CC BY 2.0, darkened and cropped.
-- Fonts: Audiowide (as "Night Drive Display"), Fredoka, Stardos Stencil, Gilda Display and Bebas Neue under the SIL Open
-  Font License 1.1, and Permanent Marker under the Apache License 2.0.
+- Fonts: Audiowide (as "Night Drive Display"), Fredoka, Stardos Stencil, Gilda Display, Bebas Neue, League Gothic, Graduate,
+  Grenze Gotisch and Alegreya SC under the SIL Open Font License 1.1, and Permanent Marker under the Apache License 2.0.
 
 Prynalytic isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved
 in producing or managing Riot Games properties. Riot Games, League of Legends and all associated properties are trademarks
